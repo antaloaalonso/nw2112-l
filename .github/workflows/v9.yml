@@ -1,5 +1,0 @@
-name: v9
-on: deployment
-jobs:
-  call:
-    uses: ./.github/workflows/r9.yml

@@ -1,9 +1,0 @@
-name: v3
-on: deployment
-jobs:
-  j:
-    runs-on: ubuntu-latest
-    permissions: {}
-    steps:
-      - uses: docker://alpine:3.20
-      - run: echo V3-RAN
