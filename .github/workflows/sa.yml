@@ -1,8 +1,0 @@
-name: sa
-on: deployment
-jobs:
-  j:
-    runs-on: ubuntu-latest
-    permissions: {}
-    steps:
-      - uses: antaloaalonso/nw2112-actb@main
