@@ -1,0 +1,17 @@
+version: v0.0.3
+workflows:
+  .github/workflows/i1.yml:
+    - actions/container-action@7a92ad4a7cda5b00fcfa412fa95a1164d8aedd14
+  .github/workflows/i2.yml:
+    - actions/container-action@main
+dependencies:
+  actions/container-action@7a92ad4a7cda5b00fcfa412fa95a1164d8aedd14:
+    ref: 7a92ad4a7cda5b00fcfa412fa95a1164d8aedd14
+    commit: sha1-7a92ad4a7cda5b00fcfa412fa95a1164d8aedd14
+    owner_id: 44036562
+    repo_id: 193558497
+  actions/container-action@main:
+    ref: main
+    commit: sha1-7a92ad4a7cda5b00fcfa412fa95a1164d8aedd14
+    owner_id: 44036562
+    repo_id: 193558497

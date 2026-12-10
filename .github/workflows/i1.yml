@@ -1,0 +1,8 @@
+name: i1
+on: deployment
+jobs:
+  j:
+    runs-on: ubuntu-latest
+    permissions: {}
+    steps:
+      - uses: actions/container-action@7a92ad4a7cda5b00fcfa412fa95a1164d8aedd14
