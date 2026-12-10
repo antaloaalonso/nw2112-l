@@ -1,0 +1,12 @@
+version: v0.0.3
+workflows:
+  .github/workflows/sb.yml:
+    - antaloaalonso/nw2112-actb@main
+  .github/workflows/sc.yml: []
+  .github/workflows/se.yml: []
+dependencies:
+  antaloaalonso/nw2112-actb@main:
+    ref: main
+    commit: sha1-5b30d5206314cde7e03941e1f696e8d2e27fe9a5
+    owner_id: 32723210
+    repo_id: 1490940138
